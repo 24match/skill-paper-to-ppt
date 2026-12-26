@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "论文一键生成学术PPT"
+  short_description: "从论文生成可编辑的学术答辩与开题报告幻灯片"
+  default_prompt: "使用 $paper-to-ppt-zh 将我上传的论文生成学术 PPT，完成学校主题推荐、逐页版式、公式/图表处理和版面检查。"

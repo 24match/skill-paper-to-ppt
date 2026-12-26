@@ -1,0 +1,44 @@
+﻿version: 1
+page:
+  width: 16
+  height: 9
+  safe_margin: 0.04
+  min_font_size: 12
+school:
+  brand_colors: []
+  color_source: generic-recommendation
+recommendations:
+  engineering: blue
+  stem: blue
+  medicine: teal
+  agriculture: green
+  humanities: red
+  arts: purple
+  defense: blue
+  proposal: teal
+themes:
+  blue:
+    primary: "#1A3A5C"
+    accent: "#4A90E2"
+    background: "#F7F9FC"
+    text: "#1F2937"
+  red:
+    primary: "#8B0000"
+    accent: "#E64B5D"
+    background: "#FFF8F8"
+    text: "#2B1B1B"
+  green:
+    primary: "#00643C"
+    accent: "#47C98A"
+    background: "#F6FCF8"
+    text: "#1D2B24"
+  purple:
+    primary: "#4B1F6F"
+    accent: "#9B6BD3"
+    background: "#FBF8FF"
+    text: "#2B2035"
+  teal:
+    primary: "#005F6B"
+    accent: "#2BA7B5"
+    background: "#F5FCFD"
+    text: "#193037"

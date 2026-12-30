@@ -1,12 +1,8 @@
-﻿version: 1
+version: 1
 page:
-  width: 16
-  height: 9
-  safe_margin: 0.04
   min_font_size: 12
-school:
-  brand_colors: []
-  color_source: generic-recommendation
+# 按学校全称匹配，配置示例见 references/themes.md
+schools: {}
 recommendations:
   engineering: blue
   stem: blue
@@ -16,6 +12,13 @@ recommendations:
   arts: purple
   defense: blue
   proposal: teal
+  理工科: blue
+  工程: blue
+  医学: teal
+  农学: green
+  人文: red
+  艺术: purple
+  开题: teal
 themes:
   blue:
     primary: "#1A3A5C"
@@ -33,12 +36,12 @@ themes:
     background: "#F6FCF8"
     text: "#1D2B24"
   purple:
-    primary: "#4B1F6F"
+    primary: "#4B006E"
     accent: "#9B6BD3"
     background: "#FBF8FF"
     text: "#2B2035"
   teal:
-    primary: "#005F6B"
+    primary: "#005064"
     accent: "#2BA7B5"
     background: "#F5FCFD"
     text: "#193037"
